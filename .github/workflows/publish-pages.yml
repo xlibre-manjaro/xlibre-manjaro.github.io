@@ -49,6 +49,8 @@ jobs:
 
       - name: Generate directory index
         uses: gacts/directory-listing@v1
+        with:
+          target: ${{ env.ARCH }}
 
       - name: Generate LISTING
         run: |
